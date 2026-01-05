@@ -4,7 +4,7 @@ import { StyleSheet, Text, View } from 'react-native';
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>React Native User List App</Text>
+      <Text>Expo User List App</Text>
       <StatusBar style="auto" />
     </View>
   );
